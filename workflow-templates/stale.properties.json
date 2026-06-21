@@ -1,0 +1,6 @@
+{
+  "name": "Close stale PRs",
+  "description": "Marks pull requests stale after 23 days of inactivity and closes them 7 days later. Runs weekly.",
+  "iconName": "octicon clock",
+  "categories": ["Automation"]
+}

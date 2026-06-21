@@ -1,0 +1,7 @@
+{
+  "name": "Python CI (ruff + mypy + pytest)",
+  "description": "Lint, format-check, type-check, and test Python (uv). Runs on PRs and pushes to the default branch.",
+  "iconName": "octicon python",
+  "categories": ["Python", "Continuous integration"],
+  "filePatterns": ["pyproject.toml$", "requirements.*\\.txt$", "setup.py$"]
+}
