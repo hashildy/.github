@@ -24,7 +24,7 @@ jobs:
             if nothing further happens. Comment or push to keep it open.
           close-pr-message: >
             Closing this PR after ~30 days of inactivity. Feel free to reopen it.
-          exempt-pr-labels: "no-stale,security,pinned"
+          exempt-pr-labels: "no-stale,security,pinned,dependencies"
           # Leave issues alone by default (-1 disables).
           days-before-issue-stale: -1
           days-before-issue-close: -1
