@@ -1,0 +1,7 @@
+{
+  "name": "Go CI (build + vet + golangci-lint + test)",
+  "description": "Build, vet, lint with golangci-lint, and test with the race detector. Runs on PRs and pushes to the default branch.",
+  "iconName": "octicon terminal",
+  "categories": ["Go", "Continuous integration"],
+  "filePatterns": ["go.mod$"]
+}
